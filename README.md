@@ -365,15 +365,11 @@ Potential enhancements include:
 
 **Ansh Rana**
 
-BCA (Hons.) – Parul University
 
 GitHub: [@AnshRana05](https://github.com/AnshRana05)
 
 Project Repository: [TaskManager](https://github.com/AnshRana05/TaskManager)
 
----
 
-## License
 
-This project is developed as part of a Flutter Developer Internship assignment.
 
